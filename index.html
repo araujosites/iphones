@@ -1,1 +1,220 @@
 
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEUS IPHONES</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+header {
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-bottom: 1px solid #e5e5e7;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  color: #777;
+}
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.phones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.phone {
+  background: white;
+  padding: 25px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 5px 20px #0000000a;
+}
+
+.phone .emoji {
+  font-size: 65px;
+  margin: 10px;
+}
+
+.phone h3 {
+  margin: 10px 0;
+}
+
+.phone button {
+  background: #0071e3;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.phone button:hover {
+  background: #005bb5;
+}
+
+#details {
+  display: none;
+  margin-top: 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 22px;
+}
+
+.action {
+  display: inline-block;
+  margin: 5px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #f0f0f5;
+  color: #1d1d1f;
+  text-decoration: none;
+}
+
+.note {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MEUS IPHONES</h1>
+  <p>O teu centro de controlo pessoal</p>
+</header>
+
+<main>
+
+<h2>Os meus dispositivos</h2>
+
+<div class="phones">
+
+  <div class="phone">
+    <div class="emoji">📱</div>
+    <h3>iPhone 13 Pro</h3>
+    <button onclick="selecionar('iPhone 13 Pro')">
+      Selecionar
+    </button>
+  </div>
+
+  <div class="phone">
+    <div class="emoji">📱</div>
+    <h3>iPhone 13</h3>
+    <button onclick="selecionar('iPhone 13')">
+      Selecionar
+    </button>
+  </div>
+
+  <div class="phone">
+    <div class="emoji">📱</div>
+    <h3>iPhone 14 Pro</h3>
+    <button onclick="selecionar('iPhone 14 Pro')">
+      Selecionar
+    </button>
+  </div>
+
+  <div class="phone">
+    <div class="emoji">📱</div>
+    <h3>iPhone 15</h3>
+    <button onclick="selecionar('iPhone 15')">
+      Selecionar
+    </button>
+  </div>
+
+</div>
+
+<section id="details">
+
+  <h2 id="phoneName"></h2>
+
+  <p>Dispositivo selecionado.</p>
+
+  <h3>Funcionalidades disponíveis</h3>
+
+  <a class="action"
+     href="https://www.icloud.com/"
+     target="_blank"
+     rel="noopener">
+     iCloud
+  </a>
+
+  <a class="action"
+     href="https://www.instagram.com/"
+     target="_blank"
+     rel="noopener">
+     Instagram
+  </a>
+
+  <a class="action"
+     href="https://web.whatsapp.com/"
+     target="_blank"
+     rel="noopener">
+     WhatsApp
+  </a>
+
+  <p class="note">
+    Estes atalhos abrem serviços no navegador.
+    Não representam controlo remoto do iPhone.
+    O acesso a dados e mensagens depende das
+    funcionalidades oficiais de cada serviço.
+  </p>
+
+</section>
+
+</main>
+
+<footer>
+  MEUS IPHONES · Painel pessoal
+</footer>
+
+<script>
+function selecionar(nome) {
+  document.getElementById("details").style.display = "block";
+  document.getElementById("phoneName").textContent = nome;
+  document.getElementById("details").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
